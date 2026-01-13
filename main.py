@@ -45,7 +45,7 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 async def startup_event():
     connection_pool.initialize(
         host="localhost",
-        user="root",
+        user="sam",
         password="Sam@130201",
         database="election",
         charset="utf8mb4",
