@@ -126,7 +126,7 @@ def login(log: Login):
             return {"status": "Fail", "Message": "Invalid credentials"}
 
         else:
-            is_admin = user["user_name"].lower() in ["admin", "gite"]
+            is_admin = user["user_name"].lower() in ["admin", "boraste"]
             
             token = create_token({"id":user["id"],"name":user["name"]})
             return{
